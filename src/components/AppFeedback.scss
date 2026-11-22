@@ -1,0 +1,80 @@
+.notice {
+  position: fixed;
+  right: 24px;
+  top: 20px;
+  padding: 14px 20px;
+  border: 1px solid #abe1c7;
+  border-radius: 12px;
+  background: #f0fff6;
+  color: #197953;
+  box-shadow: 0 8px 28px #123e2520;
+  z-index: 30;
+  font-size: 14px;
+}
+.delete-toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  max-width: calc(100% - 32px);
+  padding: 17px 20px 21px;
+  border-radius: 14px;
+  background: #a72e3c;
+  color: white;
+  overflow: hidden;
+  box-shadow: 0 12px 40px #7d1b3030;
+  &__content {
+    display: grid;
+    gap: 3px;
+  }
+  &__content strong {
+    font-size: 14px;
+  }
+  &__content span {
+    font-size: 12px;
+    opacity: 0.8;
+  }
+  &__undo {
+    padding: 8px 12px;
+    border: 1px solid #ffffff70;
+    color: white;
+    background: transparent;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  &__progress {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 4px;
+    width: 100%;
+    background: #ffabb4;
+    transform-origin: left;
+    animation: undo-countdown 5s linear forwards;
+  }
+}
+@keyframes undo-countdown {
+  to {
+    transform: scaleX(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .delete-toast__progress {
+    animation-timing-function: steps(5);
+  }
+}
+@media (max-width: 500px) {
+  .delete-toast {
+    right: 16px;
+    bottom: 16px;
+    gap: 12px;
+  }
+  .notice {
+    right: 16px;
+    left: 16px;
+  }
+}

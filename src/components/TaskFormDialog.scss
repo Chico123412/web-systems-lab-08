@@ -1,0 +1,51 @@
+.task-form {
+  display: grid;
+  gap: 18px;
+  &__field {
+    display: grid;
+    gap: 7px;
+    font-size: 13px;
+    font-weight: 650;
+    color: #60718c;
+  }
+  &__input {
+    width: 100%;
+    border: 1px solid #dce4f0;
+    border-radius: 10px;
+    padding: 11px 13px;
+    background: #fbfcfe;
+    color: #253b59;
+    font-weight: 400;
+    min-width: 0;
+  }
+  &__input--textarea {
+    min-height: 95px;
+    resize: vertical;
+  }
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  &__error {
+    color: #c63f4e;
+    font-size: 12px;
+    margin: 0;
+  }
+  &__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 8px;
+    border-top: 1px solid #edf1f6;
+    padding-top: 20px;
+  }
+}
+@media (max-width: 480px) {
+  .task-form__row {
+    grid-template-columns: 1fr;
+  }
+  .task-form__actions {
+    flex-wrap: wrap;
+  }
+}

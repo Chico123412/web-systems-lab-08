@@ -8,17 +8,19 @@ export interface Task {
   priority: Priority
   category: string
   userId: number
+  // Client-owned metadata: DummyJSON /todos не повертає автора та дату.
+  createdBy: string
+  createdAt: string | null
 }
 
-export type TaskDraft = Omit<Task, 'id' | 'completed'>
-
+export type TaskFormData = Pick<Task, 'title' | 'description' | 'category' | 'priority'>
+export type TaskDraft = TaskFormData & { userId: number; createdBy: string }
 export interface ApiTodo {
   id: number
   todo: string
   completed: boolean
   userId: number
 }
-
 export interface TodosResponse {
   todos: ApiTodo[]
   total: number

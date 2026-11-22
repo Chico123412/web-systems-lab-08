@@ -1,0 +1,57 @@
+.profile-page {
+  max-width: 520px;
+  margin: 45px auto;
+  text-align: center;
+  background: white;
+  padding: 36px;
+  border: 1px solid #e3eaf4;
+  border-radius: 20px;
+  &__avatar {
+    display: grid;
+    place-items: center;
+    width: 74px;
+    height: 74px;
+    margin: auto auto 16px;
+    background: #edf3ff;
+    color: #2563eb;
+    border-radius: 22px;
+    font-size: 27px;
+    font-weight: 750;
+  }
+  &__title {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+  &__badge {
+    display: inline-block;
+    padding: 4px 11px;
+    color: #259b74;
+    background: #ecf9f2;
+    border-radius: 6px;
+    font-size: 12px;
+  }
+  &__details {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    text-align: left;
+    gap: 12px;
+    margin: 28px 0;
+    background: #f8fafe;
+    padding: 18px;
+    border-radius: 12px;
+    font-size: 13px;
+  }
+  &__details dt {
+    color: #8a98ad;
+  }
+  &__details dd {
+    margin: 0;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+  &__description {
+    color: #8a98ad;
+    font-size: 13px;
+    margin-bottom: 24px;
+  }
+}
